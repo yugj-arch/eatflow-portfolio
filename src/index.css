@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* Premium Dark Theme */
+@layer base {
+  :root {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Vibrant neon orange */
+    --primary: 14.3 100% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 14.3 100% 67%;
+
+    /* Warm secondary */
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+
+    /* Fresh green for success states */
+    --accent: 142.1 76.2% 36.3%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 14.3 100% 55%;
+
+    --radius: 1rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(14 100% 57%), hsl(354 70% 54%));
+    /* Cinematic Hero Gradient for dark mode */
+    --gradient-hero: linear-gradient(180deg, rgba(9, 9, 11, 0.2) 0%, hsl(240 10% 3.9%) 100%);
+    
+    /* Shadows */
+    --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.4);
+    --shadow-hover: 0 8px 30px hsl(14 100% 57% / 0.15), 0 0 15px hsl(14 100% 57% / 0.1);
+    
+    /* Transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Outfit', sans-serif;
+  }
+  
+  /* Adding some global glow effects */
+  .glass-header {
+    @apply bg-background/50 backdrop-blur-xl border-b border-white/5;
+  }
+  
+  .glass-card {
+    @apply bg-card/40 backdrop-blur-md border border-white/5;
+  }
+}
