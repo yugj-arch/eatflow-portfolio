@@ -1,37 +1,41 @@
 
+# EatFlow 🍔🚀
 
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)](https://vitejs.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+![EatFlow Banner](https://via.placeholder.com/1000x300?text=EatFlow+-+Online+Food+Delivery+System)
 
-> A short, punchy description of what your project does, what problem it solves, and who it's for.
+## 📌 Overview
+EatFlow is a responsive, full-stack online food delivery web application designed to provide a seamless browsing, ordering, and checkout experience. The system leverages a scalable backend architecture to manage user authentication, real-time menu rendering, and order processing efficiently.
 
----
+This repository demonstrates practical implementation of frontend-backend integration, state management, and cloud database interactions.
 
 ## ✨ Features
+* **Secure User Authentication:** Implemented secure login/signup flows using cloud authentication.
+* **Dynamic Menu Management:** Real-time fetching and rendering of restaurant items from a NoSQL database.
+* **Interactive Cart System:** Dynamic state management for adding, removing, and calculating cart totals before checkout.
+* **Responsive UI/UX:** Mobile-first design principles ensuring a consistent experience across desktop and mobile devices.
 
-- **Feature One:** Describe what makes this feature special.
-- **Feature Two:** Highlight another core functionality.
-- **Modern UI:** Built with [shadcn/ui](https://ui.shadcn.com/) and Tailwind CSS for a sleek, responsive design.
-- **Lightning Fast:** Powered by Vite for instant server start and lightning-fast HMR.
+## 🛠 Tech Stack
+* **Frontend:** HTML5, CSS3, JavaScript (ES6+)
+* **Backend/BaaS:** Firebase (Authentication, Firestore Database)
+* **Hosting/Deployment:** [e.g., Firebase Hosting / Vercel / GitHub Pages]
+
+## 🏗 System Architecture (High-Level)
+1. **Client Layer:** Handles DOM manipulation, event listening, and UI state (Cart, User Session).
+2. **Integration Layer:** RESTful/SDK-based communication handling asynchronous requests for data fetching and user state.
+3. **Data Layer (Firebase):** Manages user credentials securely and stores operational data (menu items, order history).
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Local Development & Setup
 
-Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
+To evaluate or run this project locally, follow these steps:
 
 ### Prerequisites
+* A modern web browser (Chrome, Firefox, Safari)
+* A local development server (e.g., VS Code Live Server, Python SimpleHTTPServer, or Node `http-server`)
+* A Firebase account (for setting up your own database instance)
 
-Ensure you have [Node.js](https://nodejs.org/) installed on your machine (v18+ recommended).
-
-### Installation
-
-1. **Clone the repository**
-   ```sh
-   git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/yugj-arch/eatflow-portfolio.git](https://github.com/yugj-arch/eatflow-portfolio.git)
+cd eatflow-portfolio
